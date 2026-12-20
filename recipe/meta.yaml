@@ -3,7 +3,7 @@
 
 package:
   name: r-l1pack
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7001695cff505a3d00a083414801bea089aef2c9d700fd66d19b3ae9d0f55bc5
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
